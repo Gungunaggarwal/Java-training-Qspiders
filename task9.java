@@ -1,23 +1,33 @@
-package arraystatements;
+package methodstatements;
 
 import java.util.Scanner;
 
 public class task9 {
-	public static void main(String[] args) {
+
+	public static int calculateTotal(int a, int b, int c) {
 		// TODO Auto-generated method stub
-		Scanner sc = new Scanner(System.in);
-		int[] a = {10,20,30,40};
+		return a+b+c;
 		
-		
-		//int largest = a[0];
-		for(int i =1;i<a.length;i+=2) {
-			System.out.println(a[i]);
+
+	}
+	public static void showResult(int total) {
+		if(total>=200 ) {
+			System.out.println("A");
 		}
-		
-		
-		
-		
+		else if(total>=100 && total<200){
+			System.out.println("B");
+		}
+		else {
+			System.out.println("C");
+		}
+	}
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int a = sc.nextInt();
+		int b = sc .nextInt();
+		int c = sc.nextInt();
+		int total = a+b+c;
+		showResult(total);
+	}
 
-	}}
-
-
+}

@@ -1,30 +1,14 @@
-package encapsulation;
+package oopfundamentals;
 
 public class Marker {
-	private int price;
-	private String color;
-	public int getPrice() {
-		return price;
-		
+	Marker(){
+		System.out.println("From marker ");
 	}
-	public void setPrice(int price) {
-		this.price = price;
-	}
-	public String getColor() {
-		return color;
-	}
-	public void setColor(String Colour) {
-		this.color = color;
-	}
-	public static void main(String[] args) {
-		Marker m = new Marker();
-		m.price = 10;
-		m.color = "Red";
-		m.setColor("Red");
-		m.setPrice(10);
-		System.out.println(m.getPrice());
-		System.out.println(m.getColor());
-		
-	}
+public static void main(String[] args) {
+	System.out.println("Main starts");
+	Marker m = new Marker();
+	System.out.println("Main ends");
+	
+}
 
 }

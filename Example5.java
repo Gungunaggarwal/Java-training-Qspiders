@@ -1,23 +1,26 @@
-package ArrayListExample;
+package IntefaceEx;
 import java.util.*;
+
 public class Example5 {
-public static void main(String[] args) {
-	ArrayList<Integer> a1 = new ArrayList<>();
-	a1.add(10);
-	a1.add(20);
-	a1.add(50);
-	
-	Iterator i = a1.iterator();
-	ListIterator i1= a1.listIterator(3);
-//	System.out.println(i.next());
-//	System.out.println(i.next());
-//	System.out.println(i.next());
-	while(i.hasNext()) {
-		System.out.println(i.next());
+	public static void main(String[] args) {
+		int[] arr = {10,20,30,04,90};
+		
+		
+        Arrays.stream(arr).filter(x->x%2==1).forEach(System.out::println);
+
+        List<String> list = Arrays.asList("Dinga", "Tinga", "Shubhi", "Chenga", "shubhna", "Dingi");
+        list.stream().filter(x-> x.startsWith("A")).forEach(System.out::println);
+        list.stream().map(String::toUpperCase).forEach(System.out::println);
+        list.stream().map(String::toLowerCase).filter(x-> x.length()>3).forEach(System.out::println);
 	}
-	while(i1.hasPrevious()) {
-		System.out.println(i1.previous());
-	}
+
+	 
 	
-}
+	
+	
+	
+	
+	
+	
+	
 }

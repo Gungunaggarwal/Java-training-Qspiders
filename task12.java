@@ -1,23 +1,24 @@
-package arraystatements;
+package methodstatements;
 
 import java.util.Scanner;
 
 public class task12 {
-	public static void main(String[] args) {
-		// TODO Auto-generated method stub
-		Scanner sc = new Scanner(System.in);
-		int[] a = {10,20,30,40};
-		int sum =0;
-		for(int i =0;i<a.length;i++) {
-			sum=sum+a[i];
-			
+	public static void showResult(int a, int b) {
+		if(a>b) {
+			System.out.println(a+ " is greater than " + b);
 		}
-		
-		System.out.println(sum/a.length);
-		
-		
-
+		else {
+			System.out.println(b + " is greater than " + a);
+		}
 	}
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int a = sc.nextInt();
+		int b = sc.nextInt();
+		
+		showResult(a,b);
+	}
+
 }
 
 

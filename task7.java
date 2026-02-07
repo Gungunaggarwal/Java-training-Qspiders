@@ -1,28 +1,29 @@
-package arraystatements;
+package statements;
 
-
+import java.util.Scanner;
 
 public class task7 {
-	public static void main(String[] args) {
-		// TODO Auto-generated method stub
+
 	
-		int[] a = {10,23,30,47,50};
-		int even=0;
-		int odd=0;
+	    public static void main(String[] args) {
 
-		for(int i =0;i<a.length;i++) {
-			if(a[i]%2==0) {
-				even++;
-		}
-			else {
-				odd++;
-			}
-		
-		}
-		System.out.println(even);
-		System.out.println(odd);
-		
+	        Scanner sc = new Scanner(System.in);
+	        int n = sc.nextInt();
+	        
 
-	}}
+	        int temp = n;
+	        int sum = 0;
 
+	        while (n > 0) {
+	            int digit = n % 10;
+	            sum = sum + (digit * digit * digit);
+	            n = n / 10;
+	        }
+
+	        if (sum == temp)
+	            System.out.println("Armstrong number");
+	        else
+	            System.out.println("Not Armstrong number");
+	    }
+	}
 
